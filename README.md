@@ -37,5 +37,3 @@ Here is blueflylabor.
 <a href="https://github.com/blueflylabor">
 <img height="190" src="https://github-readme-stats-psi-amber.vercel.app/api/top-langs/?username=blueflylabor&layout=compact&langs_count=8" />
 </a>
-
-![Map](https://mapmyvisitors.com/map.png?cl=ffffff&w=a&t=n&d=mDCIvYPIKRouJHRiYO6dqK_22eqhTKe0NbwHcydn2l4)
