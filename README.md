@@ -1,23 +1,38 @@
 # Hi there, I'm blueflylabor 👋
 
-Welcome to my GitHub homepage! 
+Welcome to my GitHub homepage!
 
-🌐 **Blog**: [blueflylabor.github.io](https://github.io) · [博客园](https://cnblogs.com)  
-![](https://komarev.com)
+🌐 **Blog**: [blueflylabor.github.io](https://blueflylabor.github.io)  
+![](https://komarev.com/ghpvc/?username=blueflylabor)
 
 ---
 
 ### 🌍 Languages
-- 中文、English、Deutsch
+
+![中文](https://img.shields.io/badge/%E4%B8%AD%E6%96%87-%E2%98%85%E2%98%85%E2%98%85%E2%98%85%E2%98%85-green?style=flat-square)
+![English](https://img.shields.io/badge/English-%E2%98%85%E2%98%85%E2%98%85%E2%98%86%E2%98%86-green?style=flat-square)
+![Deutsch](https://img.shields.io/badge/Deutsch-%E2%98%85%E2%98%86%E2%98%86%E2%98%86%E2%98%86-green?style=flat-square)
 
 ---
 
 ### 🛠️ Tech Stack
-- **Languages**: C, C++, Python, Java, MATLAB, Bash
-- **Tools & Frameworks**: Linux, Docker, MySQL, PyTorch, Git
+
+**Programming Languages**  
+![Programming Languages](https://skillicons.dev/icons?i=c,cpp,matlab,python,bash,java,latex)
+
+**Tools & Frameworks**  
+![Tools](https://skillicons.dev/icons?i=linux,mysql,docker,nginx,pytorch,git)
+
+**Currently Learning**  
+![Currently Learning](https://skillicons.dev/icons?i=cpp,go,pytorch)
 
 ---
 
 ### 📊 Stats
-![](https://vercel.app)
-![](https://vercel.app)
+
+<a href="https://github.com/blueflylabor">
+  <img height="190" src="https://github-readme-stats-psi-amber.vercel.app/api?username=blueflylabor&count_private=false&show_icons=true&include_all_commits=false" />
+</a>
+<a href="https://github.com/blueflylabor">
+  <img height="190" src="https://github-readme-stats-psi-amber.vercel.app/api/top-langs/?username=blueflylabor&layout=compact&langs_count=8" />
+</a>
