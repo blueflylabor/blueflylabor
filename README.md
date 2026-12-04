@@ -1,8 +1,6 @@
 # Welcome to my homepage
 
 ## Website
-- [new site](https://www.cnblogs.com/blueflylabor)
-- [old site](https://www.cnblogs.com/Carrawayang)
 - [blueflylabor.github.io](https://blueflylabor.github.io)
 
 Hi guys, welcome!
